@@ -138,11 +138,3 @@ Original manuscript:
 [EPIGEN](https://github.com/cramanuj/EPIGEN).
 Original analysis:
 [Epigen_Rcodes](https://github.com/cramanuj/Epigen_Rcodes).
-
-## License
-
-The original EPIGEN analysis repository does not specify a software license.
-This is a private source draft for the original author's review. Select a
-distribution license with the rights holders and confirm the maintainer contact
-before public publication. JAGUAR's GPL-2 license is one possible choice if
-authorized by the rights holders.
