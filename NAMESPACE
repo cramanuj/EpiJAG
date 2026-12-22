@@ -1,0 +1,4 @@
+useDynLib(EpiJAG, .registration = TRUE)
+importFrom(Rcpp,evalCpp)
+export(epijag_scan)
+export(epijag_simulate)

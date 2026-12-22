@@ -1,0 +1,21 @@
+Package: EpiJAG
+Type: Package
+Title: Joint Multi-Tissue eQTL Mapping with DNA Methylation
+Version: 0.1.0
+Authors@R: c(person("Chaitanya R.", "Acharya", role = c("aut", "cre"),
+    email = "c.acharya@duke.edu"), person("Kouros", "Owzar", role = "ctb"),
+    person("Andrew S.", "Allen", role = "ctb"))
+Description: A research implementation of the joint score test described by
+    Acharya, Owzar and Allen (2017) <doi:10.1186/s12859-017-1856-9>.
+    Tests genotype, genotype-by-methylation, tissue-specific genotype, and
+    tissue-specific genotype-by-methylation associations with gene expression.
+    Fits one mixed-effects null model per expression-methylation pair and
+    reuses it across candidate variants. Includes the historical score
+    kernel and a named-matrix interface with explicit sample alignment.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: lme4, Rcpp, stats
+LinkingTo: Rcpp, RcppArmadillo
+NeedsCompilation: yes
+SystemRequirements: C++17
