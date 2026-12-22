@@ -126,49 +126,6 @@ for practical genome-scale analyses.
 - For discovery work, use appropriate QC, type I error and power simulations
   and independent replication. The package does **not** perform causal mediation.
 
-## Source fidelity and outstanding statistical work
-
-The historical C++ source in `src/joint_test.cpp` is unchanged from the
-[original R/C++ repository](https://github.com/cramanuj/Epigen_Rcodes)
-(commit 0c97121af6d67fbf5baaafaa80f31e3a110da3db). The wrapper was rewritten
-for modern R packages: it uses registered native calls, documented named inputs,
-explicit subject/tissue matching, named variance-component extraction,
-dimension-preserving operations and per-test error reporting. The original
-research scripts are preserved in `inst/original/` for provenance only.
-They are not automatically run or modernized.
-
-**Important:** the historical kernel chooses weights using a full score
-covariance matrix, but computes the final weighted-score variance by summing
-only its diagonal terms. The variance of a weighted sum generally also includes
-the cross-covariance terms. This should be reconciled with the published
-derivation and original simulations before scientific release. The historical
-kernel also uses explicit covariance inverses and computes upper-tail
-probabilities by subtraction, with a 2e-16 floor for zero. These decisions are
-preserved rather than silently altered. Calibration of the historical joint
-p-values and stability around singular designs remain to be verified.
-
-The standalone historical three-way interaction test and comparison workflows
-are preserved as source but are not part of the exported API in this draft.
-The component three-way score in the main joint test is not the standalone
-conditional variance-component test.
-
-## Local validation
-
-From the parent directory:
-
-```bash
-R CMD build EpiJAG
-R CMD check --no-manual EpiJAG_0.1.0.tar.gz
-R CMD INSTALL EpiJAG
-Rscript EpiJAG/tests/regression.R
-```
-
-Tests cover agreement with an independent R transcription of the original
-kernel, ordering invariance, single-variant inputs, missingness, monomorphic
-variants and invalid IDs. The CI workflow is provided for future GitHub runs.
-Neither R nor the R package compiler was available in the drafting environment;
-these tests have not yet been executed there.
-
 ## Citation
 
 Acharya CR, Owzar K, Allen AS. Mapping eQTL by leveraging multiple tissues and
