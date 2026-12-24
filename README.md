@@ -4,8 +4,6 @@
 
 EpiJAG is the proposed R package follow-up to [JAGUAR](https://github.com/cramanuj/JAGUAR). It implements the historical joint score test introduced by Acharya, Owzar and Allen (2017) for detecting genetic associations with gene expression while leveraging DNA methylation measured across tissues from the same individuals.
 
-**Development status:** version 0.1.0, source-package draft. The original score kernel is retained for reproducibility. Compilation, regression tests, statistical calibration and licensing must be verified before a public release or production analysis.
-
 ## Scientific rationale
 
 JAGUAR jointly models genotype effects across tissues while accounting for correlated observations from the same individual. EpiJAG additionally incorporates methylation, allowing discovery of genetic associations that depend on methylation or vary by tissue. It accommodates four genetic association components:
