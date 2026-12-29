@@ -132,7 +132,9 @@ DNA methylation. *BMC Bioinformatics*. 2017;18:455.
 
 Original JAGUAR:
 [https://github.com/cramanuj/JAGUAR](https://github.com/cramanuj/JAGUAR).
+
 Original manuscript:
 [EPIGEN](https://github.com/cramanuj/EPIGEN).
+
 Original analysis:
 [Epigen_Rcodes](https://github.com/cramanuj/Epigen_Rcodes).
