@@ -47,7 +47,7 @@ R CMD INSTALL EpiJAG
 After you create and populate a GitHub repository named `EpiJAG` in your own GitHub account, installation would use:
 
 ```r
-# This URL is proposed; the new repository has not been published.
+
 remotes::install_github("cramanuj/EpiJAG")
 ```
 
